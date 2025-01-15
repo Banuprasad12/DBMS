@@ -32,22 +32,22 @@ const COLORS = ["#8884d8", "#82ca9d", "#ffc658", "#ff7300"];
 
 const Reports = () => {
   return (
-    <div className="p-8 ml-64 animate-fade-in">
-      <h1 className="text-3xl font-bold mb-6">Reports & Analysis</h1>
+    <div className="p-10 pl-80 pr-10 max-w-[1800px] mx-auto animate-fade-in">
+      <h1 className="text-4xl font-bold mb-10">Reports & Analysis</h1>
       
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <Card>
-          <CardHeader>
-            <CardTitle>Learning Progress</CardTitle>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <Card className="h-[600px]">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-2xl">Learning Progress</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="h-[300px]">
+            <div className="h-[500px]">
               <ResponsiveContainer width="100%" height="100%">
                 <LineChart data={learningProgress}>
                   <CartesianGrid strokeDasharray="3 3" />
-                  <XAxis dataKey="month" />
-                  <YAxis yAxisId="left" />
-                  <YAxis yAxisId="right" orientation="right" />
+                  <XAxis dataKey="month" tick={{ fontSize: 14 }} />
+                  <YAxis yAxisId="left" tick={{ fontSize: 14 }} />
+                  <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 14 }} />
                   <Tooltip />
                   <Line
                     yAxisId="left"
@@ -55,6 +55,7 @@ const Reports = () => {
                     dataKey="courses"
                     stroke="#8884d8"
                     name="Courses Completed"
+                    strokeWidth={2}
                   />
                   <Line
                     yAxisId="right"
@@ -62,6 +63,7 @@ const Reports = () => {
                     dataKey="hours"
                     stroke="#82ca9d"
                     name="Learning Hours"
+                    strokeWidth={2}
                   />
                 </LineChart>
               </ResponsiveContainer>
@@ -69,12 +71,12 @@ const Reports = () => {
           </CardContent>
         </Card>
 
-        <Card>
-          <CardHeader>
-            <CardTitle>Skill Distribution</CardTitle>
+        <Card className="h-[600px]">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-2xl">Skill Distribution</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="h-[300px]">
+            <div className="h-[500px] flex items-center justify-center">
               <ResponsiveContainer width="100%" height="100%">
                 <PieChart>
                   <Pie
@@ -83,7 +85,7 @@ const Reports = () => {
                     cy="50%"
                     labelLine={false}
                     label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
-                    outerRadius={80}
+                    outerRadius={200}
                     fill="#8884d8"
                     dataKey="value"
                   >
