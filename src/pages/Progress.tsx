@@ -42,7 +42,7 @@ const learningGoals = [
   }
 ];
 
-const Progress = () => {
+const ProgressPage = () => {
   return (
     <div className="p-8 ml-64 animate-fade-in">
       <h1 className="text-3xl font-bold mb-6">Progress Report</h1>
@@ -88,7 +88,7 @@ const Progress = () => {
                     </span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Progress value={goal.progress} className="h-2" />
+                    <Progress value={goal.progress} />
                     <span className="text-sm font-medium w-12">{goal.progress}%</span>
                   </div>
                 </div>
@@ -101,4 +101,4 @@ const Progress = () => {
   );
 };
 
-export default Progress;
+export default ProgressPage;

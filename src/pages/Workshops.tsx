@@ -46,7 +46,7 @@ const Workshops = () => {
                 <Badge 
                   variant={
                     workshop.status === "Upcoming" ? "default" :
-                    workshop.status === "Open" ? "success" : "secondary"
+                    workshop.status === "Open" ? "secondary" : "outline"
                   }
                 >
                   {workshop.status}

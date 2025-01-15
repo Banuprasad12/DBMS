@@ -40,7 +40,7 @@ const Certifications = () => {
             <CardHeader>
               <div className="flex justify-between items-start">
                 <CardTitle className="text-xl">{cert.title}</CardTitle>
-                <Badge variant={cert.status === "Completed" ? "success" : "secondary"}>
+                <Badge variant={cert.status === "Completed" ? "default" : "secondary"}>
                   {cert.status}
                 </Badge>
               </div>

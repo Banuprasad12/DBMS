@@ -2,7 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Mail, GitHub, LinkedIn, MapPin, Building, Calendar } from "lucide-react";
+import { Mail, Github, Linkedin, MapPin, Building, Calendar } from "lucide-react";
 
 const Profile = () => {
   return (
@@ -54,11 +54,11 @@ const Profile = () => {
                 john.doe@example.com
               </Button>
               <Button variant="outline" className="w-full">
-                <GitHub className="w-4 h-4 mr-2" />
+                <Github className="w-4 h-4 mr-2" />
                 github.com/johndoe
               </Button>
               <Button variant="outline" className="w-full">
-                <LinkedIn className="w-4 h-4 mr-2" />
+                <Linkedin className="w-4 h-4 mr-2" />
                 linkedin.com/in/johndoe
               </Button>
             </CardContent>
