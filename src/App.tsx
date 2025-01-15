@@ -5,6 +5,13 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Sidebar } from "./components/Sidebar";
 import Dashboard from "./pages/Dashboard";
+import Courses from "./pages/Courses";
+import Certifications from "./pages/Certifications";
+import Workshops from "./pages/Workshops";
+import Skills from "./pages/Skills";
+import Reports from "./pages/Reports";
+import Profile from "./pages/Profile";
+import Progress from "./pages/Progress";
 
 const queryClient = new QueryClient();
 
@@ -14,17 +21,17 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
-        <div className="min-h-screen flex w-full">
+        <div className="min-h-screen flex w-full bg-background text-foreground">
           <Sidebar />
           <Routes>
             <Route path="/" element={<Dashboard />} />
-            <Route path="/courses" element={<div className="p-8 ml-64">Courses Page</div>} />
-            <Route path="/certifications" element={<div className="p-8 ml-64">Certifications Page</div>} />
-            <Route path="/workshops" element={<div className="p-8 ml-64">Workshops Page</div>} />
-            <Route path="/skills" element={<div className="p-8 ml-64">Skills Page</div>} />
-            <Route path="/reports" element={<div className="p-8 ml-64">Reports Page</div>} />
-            <Route path="/profile" element={<div className="p-8 ml-64">Profile Page</div>} />
-            <Route path="/progress" element={<div className="p-8 ml-64">Progress Page</div>} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/certifications" element={<Certifications />} />
+            <Route path="/workshops" element={<Workshops />} />
+            <Route path="/skills" element={<Skills />} />
+            <Route path="/reports" element={<Reports />} />
+            <Route path="/profile" element={<Profile />} />
+            <Route path="/progress" element={<Progress />} />
           </Routes>
         </div>
       </BrowserRouter>
